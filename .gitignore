@@ -1,0 +1,7 @@
+# zsh-mini-ops (cedar-log-slayer) local ignores
+*.tar.gz
+.env
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
